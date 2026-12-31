@@ -1,0 +1,9 @@
+{
+	"Releases": [
+		{
+			"Id": "TE-3",
+			"Version": "0.0.1",
+			"DownloadUrl": "https://github.com/helmutgross/TE-3/releases/download/v0.0.1/TE-3.zip"
+		}
+		]
+}
