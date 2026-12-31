@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7C4B0D51-9E3A-4F62-9C1D-3B7A5E2D8A44}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>TE3Logic</RootNamespace>
+    <AssemblyName>TE3Logic</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <DerailValleyDir Condition=" '$(DerailValleyDir)' == '' ">E:\steam\steamapps\common\Derail Valley</DerailValleyDir>
+    <DerailValleyManaged>$(DerailValleyDir)\DerailValley_Data\Managed</DerailValleyManaged>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DV.UserManagement">
+      <HintPath>$(DerailValleyManaged)\DV.UserManagement.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.WeatherSystem">
+      <HintPath>$(DerailValleyManaged)\DV.WeatherSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(DerailValleyManaged)\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="0Harmony">
+      <HintPath>$(DerailValleyManaged)\UnityModManager\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(DerailValleyManaged)\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.CabControls.Spec">
+      <HintPath>$(DerailValleyManaged)\DV.CabControls.Spec.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.BrakeSystem">
+      <HintPath>$(DerailValleyManaged)\DV.BrakeSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.Common">
+      <HintPath>$(DerailValleyManaged)\DV.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.Inventory">
+      <HintPath>$(DerailValleyManaged)\DV.Inventory.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.Interaction">
+      <HintPath>$(DerailValleyManaged)\DV.Interaction.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.Localization">
+      <HintPath>$(DerailValleyManaged)\DV.Localization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.LayeredAudio">
+      <HintPath>$(DerailValleyManaged)\DV.LayeredAudio.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.Simulation">
+      <HintPath>$(DerailValleyManaged)\DV.Simulation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.ThingTypes">
+      <HintPath>$(DerailValleyManaged)\DV.ThingTypes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.UI">
+      <HintPath>$(DerailValleyManaged)\DV.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.UIFramework">
+      <HintPath>$(DerailValleyManaged)\DV.UIFramework.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.Utils">
+      <HintPath>$(DerailValleyManaged)\DV.Utils.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.PointSet">
+      <HintPath>$(DerailValleyManaged)\DV.PointSet.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.RailTrack">
+      <HintPath>$(DerailValleyManaged)\DV.RailTrack.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DV.SignPlacer">
+      <HintPath>$(DerailValleyManaged)\DV.SignPlacer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="WorldStreamer">
+      <HintPath>$(DerailValleyManaged)\WorldStreamer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="net.smkd.vector3d">
+      <HintPath>$(DerailValleyManaged)\net.smkd.vector3d.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.AudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.AnimationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VRModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.VRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.UIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>$(DerailValleyManaged)\Unity.TextMeshPro.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>$(DerailValleyManaged)\UnityEngine.UnityWebRequestModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityModManager">
+      <HintPath>$(DerailValleyManaged)\UnityModManager\UnityModManager.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="VRTK">
+      <HintPath>$(DerailValleyManaged)\VRTK.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ActualSpeed.cs" />
+    <Compile Include="AlsnCore.cs" />
+    <Compile Include="AlsnBridge.cs" />
+    <Compile Include="AlsnSignScanner.cs" />
+    <Compile Include="AlsnSignalsProvider.cs" />
+    <Compile Include="AlsnSignSetupPatch.cs" />
+    <Compile Include="BrakeSystem_SimulateTrainBrake_Patch.cs" />
+    <Compile Include="BrakeSystem_ValveSim_Patch.cs" />
+    <Compile Include="BrakeWarningChecker_SME_Patch.cs" />
+    <Compile Include="BrakesAudioModule_UpdateModule_Prefix.cs" />
+    <Compile Include="FastPort.cs" />
+    <Compile Include="InstrumentLight.cs" />
+    <Compile Include="DetachableHandle.cs" />
+    <Compile Include="FieldSteps.cs" />
+    <Compile Include="CclPassportPatch.cs" />
+    <Compile Include="SimPortReader.cs" />
+    <Compile Include="TractionModel.cs" />
+    <Compile Include="DieselThermalModel.cs" />
+    <Compile Include="LayeredAudio_NullSourceGuard.cs" />
+    <Compile Include="Main.cs" />
+    <Compile Include="MultiplayerBridge.cs" />
+    <Compile Include="Te3Net.cs" />
+    <Compile Include="Te3MpDiagnostics.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TE3AudioManager.cs" />
+    <Compile Include="TE3EngineSoundGate.cs" />
+    <Compile Include="TE3HudFeeder.cs" />
+    <Compile Include="TE3Log.cs" />
+    <Compile Include="TE3ModSettings.cs" />
+    <Compile Include="TE3PatchCache.cs" />
+    <Compile Include="Te3Sections.cs" />
+    <Compile Include="Te3LocomotivePairs.cs" />
+    <Compile Include="Te3CabSimulationInputs.cs" />
+    <Compile Include="Te3HandlePresence.cs" />
+    <Compile Include="Te3CoolingProbe.cs" />
+    <Compile Include="Te3Louvers.cs" />
+    <Compile Include="Te3CoolingAuto.cs" />
+<Compile Include="Te3ExhaustSmokeModel.cs" />
+<Compile Include="Te3ExhaustSystem.cs" />
+<Compile Include="Te3EpkLogic.cs" />
+<Compile Include="Te3HeadlightBeams.cs" />
+<Compile Include="Te3ReverserShaft.cs" />
+    <Compile Include="Te3TractionContactors.cs" />
+    <Compile Include="Te3TractionDiagnostics.cs" />
+    <Compile Include="Te3TractionKillSwitch.cs" />
+    <Compile Include="AlsnDirectionHelper.cs" />
+    <Compile Include="Te3SpeedLimiter.cs" />
+    <Compile Include="Te3TractionCalibration.cs" />
+<Compile Include="TractionMotor_Tick_Patch.cs" />
+    <Compile Include="MuReceiverGuard.cs" />
+	<Compile Include="PortWriteProbe.cs" />
+    <Compile Include="Te3LoadLampSystem.cs" />
+<Compile Include="TE3_395_Behavior.cs" />
+    <Compile Include="TractionMotorSet_Tick_Patch.cs" />
+    <Compile Include="TractionOverride.cs" />
+    <Compile Include="TrainCar_Start_Patch.cs" />
+    <Compile Include="UtilitiesModTrainPushFix.cs" />
+    <Compile Include="TE3BrakeWave.cs" />
+    <Compile Include="TE3HandleHintBoard.cs" />
+    <Compile Include="Te3Clock.cs" />
+    <Compile Include="Te3WeatherTime.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
